@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 75650,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "58f7a8f84066a1a83ef98098dcf5612c9098df26111068849d681868d0a23cfe",
+      "sha256": "58f7a8f84066a1a83ef98098dcf5612c9098df26111068849d681868d0a23cfe"
+    },
+    "source": {
+      "bytes": 6436,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "92389fa4f2ea1046b4ca6c57b8446ff69ba308ed42b98ac7a7b67e4508c33ac7",
+      "sha256": "92389fa4f2ea1046b4ca6c57b8446ff69ba308ed42b98ac7a7b67e4508c33ac7"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "A qubit that retraces part of its path answers negatively the triangle inequality question left for future work by Cafaro and Schneeloch (arXiv:2612.02111v1, Sec. V.B.2, p. 23, after Eq. (115)). The full complexity can exceed the sum by an arbitrarily large factor even when both angles are monotone. For such paths we determine the exact range of full complexities at fixed local complexities, time split and coordinate ranges.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 2,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "f9d30933d1729f7a3a17ab1fce630b1080bdde28",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/f9d30933d1729f7a3a17ab1fce630b1080bdde28/D5/S3/Quantum/Dynamics/CafaroSchneelochTriangleRefutation.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 75650,
+      "sha256": "58f7a8f84066a1a83ef98098dcf5612c9098df26111068849d681868d0a23cfe",
+      "url": "/api/v1/collected-papers/cafaro-schneeloch-2026-volume-complexity-triangle/files/pdf?version=2"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-19T21:36:17.305191834Z",
+    "record": "cafaro-schneeloch-2026-volume-complexity-triangle",
+    "repository_name": "10.5281-zenodo.25430629-failure-of-the-triangle-inequality-for-cafaro-and-schneeloch-s-qubit-volume",
+    "source": {
+      "bytes": 6436,
+      "sha256": "92389fa4f2ea1046b4ca6c57b8446ff69ba308ed42b98ac7a7b67e4508c33ac7",
+      "url": "/api/v1/collected-papers/cafaro-schneeloch-2026-volume-complexity-triangle/files/source?version=2"
+    },
+    "title": "Failure of the triangle inequality for Cafaro and Schneeloch's qubit volume complexity",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-19T21:36:17.305191834Z",
+        "revision": "2",
+        "version": 2,
+        "version_label": null
+      }
+    ],
+    "work": "cafaro-schneeloch-2026-volume-complexity-triangle"
+  }
+}
