@@ -5,13 +5,15 @@
 A qubit that retraces part of its path answers negatively the triangle inequality question left for future work by Cafaro and Schneeloch (arXiv:2612.02111v1, Sec. V.B.2, p. 23, after Eq. (115)). The full complexity can exceed the sum by an arbitrarily large factor even when both angles are monotone. For such paths we determine the exact range of full complexities at fixed local complexities, time split and coordinate ranges.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25430630](https://doi.org/10.5281/zenodo.25430630)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25430629](https://doi.org/10.5281/zenodo.25430629)
 - License: CC-BY-4.0
 - Version: 2
 - Mathesis record: [cafaro-schneeloch-2026-volume-complexity-triangle](https://mathesis-omega-research.apps.chrono-ai.fun/papers/cafaro-schneeloch-2026-volume-complexity-triangle?version=2)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Failure of the triangle inequality for Cafaro and Schneeloch's qubit volume complexity. Mathesis, version 2. https://mathesis-omega-research.apps.chrono-ai.fun/papers/cafaro-schneeloch-2026-volume-complexity-triangle?version=2
+Haobo Ma, Wenlin Zhang (2026). Failure of the triangle inequality for Cafaro and Schneeloch's qubit volume complexity. Mathesis, version 2. https://doi.org/10.5281/zenodo.25430630
 
 ## Statement progress
 
